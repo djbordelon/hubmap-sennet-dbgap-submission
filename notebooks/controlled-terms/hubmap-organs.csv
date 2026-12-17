@@ -1,0 +1,45 @@
+organ_abbr,organ
+AD,Adipose Tissue
+BD,Blood
+BL,Bladder
+BM,Bone Marrow
+BR,Brain
+BV,Blood Vasculature
+HT,Heart
+ID,Intervertebral Disc
+LA,Larynx
+LB,Bronchus (Left)
+LE,Eye (Left)
+LF,Fallopian Tube (Left)
+LI,Large Intestine
+LK,Kidney (Left)
+LL,Lung (Left)
+LN,Knee (Left)
+LO,Ovary (Left)
+LT,Tonsil (Left)
+LU,Ureter (Left)
+LV,Liver
+LY,Lymph Node
+ML,Mammary Gland (Left)
+MR,Mammary Gland (Right)
+PA,Pancreas
+PL,Placenta
+PR,Prostate
+PV,Pelvis
+RB,Bronchus (Right)
+RE,Eye (Right)
+RF,Fallopian Tube (Right)
+RK,Kidney (Right)
+RL,Lung (Right)
+RN,Knee (Right)
+RO,Ovary (Right)
+RT,Tonsil (Right)
+RU,Ureter (Right)
+SC,Spinal Cord
+SI,Small Intestine
+SK,Skin
+SP,Spleen
+TH,Thymus
+TR,Trachea
+UT,Uterus
+VL,Lymphatic Vasculature

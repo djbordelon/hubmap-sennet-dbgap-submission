@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.env
+.env.*
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb.bak-*
+*.bak-*
+
+# Editors and OS
+.DS_Store
+~$*
+.idea/
+.vscode/
+
+# dbGaP workflow: study-specific data and local inputs
+studies/
+docs/
+*.xlsx
+notebooks/dbgap_run_config.json
+notebooks/run_configs/
+
+# Private local material that must never be published
+*.private.md
+*-ids.txt
+archive*.txt
+*.bundle

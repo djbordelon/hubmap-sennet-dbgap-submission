@@ -1,0 +1,55 @@
+instrument_model,instrument_model_dbgap
+HiSeq,Illumina HiSeq 4000
+HiSeq 2500,Illumina HiSeq 2500
+HiSeq 4000,Illumina HiSeq 4000
+NextSeq 2000,NextSeq 2000
+NextSeq 500,NextSeq 500
+NextSeq 550,NextSeq 550
+Nextseq2000,NextSeq 2000
+NextSeq2000,NextSeq 2000
+Nextseq500-NS500488,NextSeq 500
+NextSeq550,NextSeq 550
+NovaSeq,Illumina NovaSeq 6000
+NovaSeq 6000,Illumina NovaSeq 6000
+Novaseq 6000,Illumina NovaSeq 6000
+NovaSeq X,Illumina NovaSeq X
+NovaSeq X Plus,Illumina NovaSeq X Plus
+NovaSeq6000,Illumina NovaSeq 6000
+Novaseq6000,Illumina NovaSeq 6000
+Novaseq6001,Illumina NovaSeq 6000
+Novaseq6002,Illumina NovaSeq 6000
+Novaseq6003,Illumina NovaSeq 6000
+Novaseq6004,Illumina NovaSeq 6000
+Novaseq6005,Illumina NovaSeq 6000
+Novaseq6006,Illumina NovaSeq 6000
+Novaseq6007,Illumina NovaSeq 6000
+Novaseq6008,Illumina NovaSeq 6000
+Novaseq6009,Illumina NovaSeq 6000
+Novaseq6010,Illumina NovaSeq 6000
+Novaseq6011,Illumina NovaSeq 6000
+Novaseq6012,Illumina NovaSeq 6000
+Novaseq6013,Illumina NovaSeq 6000
+Novaseq6014,Illumina NovaSeq 6000
+Novaseq6015,Illumina NovaSeq 6000
+Novaseq6016,Illumina NovaSeq 6000
+Novaseq6017,Illumina NovaSeq 6000
+Novaseq6018,Illumina NovaSeq 6000
+Novaseq6019,Illumina NovaSeq 6000
+Novaseq6020,Illumina NovaSeq 6000
+Novaseq6021,Illumina NovaSeq 6000
+Novaseq6022,Illumina NovaSeq 6000
+#NOT_USED,Illumina Genome Analyzer
+#NOT_USED,Illumina Genome Analyzer II
+#NOT_USED,Illumina Genome Analyzer IIx
+#NOT_USED,Illumina HiScanSQ
+#NOT_USED,Illumina HiSeq 3000
+#NOT_USED,Illumina HiSeq 2000
+#NOT_USED,Illumina HiSeq 1500
+#NOT_USED,Illumina HiSeq 1000
+#NOT_USED,Illumina MiSeq
+#NOT_USED,NextSeq 1000
+#NOT_USED,HiSeq X Ten
+#NOT_USED,HiSeq X Five
+#NOT_USED,Illumina HiSeq X
+#NOT_USED,Illumina MiniSeq
+#NOT_USED,Illumina iSeq 100

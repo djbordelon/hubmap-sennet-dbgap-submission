@@ -1,0 +1,18 @@
+{
+  "study_number": "phs000000",
+  "version": "v1",
+  "consortium": "HuBMAP",
+  "group_names": [
+    "Example TMC - Example Group"
+  ],
+  "organs": [
+    "Heart"
+  ],
+  "dataset_ids": [],
+  "study_root": "studies",
+  "checksum_studies_dir": "/path/to/checksum/helper/scripts",
+  "dbgap_code_dir": "/path/to/sequence/metadata/helper/scripts",
+  "transfer_method": "sequence_workbook",
+  "source_path_prefix": "/path/to/protected/study/data/",
+  "notes": "Placeholder config. Copy to notebooks/run_configs/<study>_<version>.json and replace every value."
+}

@@ -1,0 +1,17 @@
+dataset_type,library_strategy
+ATACseq,ATAC-seq
+ATACseq-bulk,ATAC-seq
+bulk-RNA,RNA-Seq
+MUSIC,OTHER
+RNAseq,RNA-Seq
+sciATACseq,ATAC-seq
+sciRNAseq,RNA-Seq
+scRNA-Seq-10x,RNA-Seq
+scRNAseq-10xGenomics-v3,RNA-Seq
+Slide-seq,RNA-Seq
+SNARE-ATACseq2,ATAC-seq
+SNARE-RNAseq2,RNA-Seq
+snATACseq,ATAC-seq
+snRNAseq-10xGenomics-v3,RNA-Seq
+snRNAseq,RNA-Seq
+WGS,WGS
